@@ -1,0 +1,29 @@
+# Dependencies
+/node_modules
+/vendor
+/target
+/dist
+
+# Build artifacts and temporary files
+/build
+/bin
+*.log
+*.tmp
+*.swp
+__pycache__/
+
+# Runtime and environment files
+.env
+.venv
+/instance/
+erl_crash.dump
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Sensitive data files
+config/*.secret.exs
+*.key
+*.pem
